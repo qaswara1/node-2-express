@@ -1,0 +1,12 @@
+{
+  "name": "express-auth",
+  "version": "1.0.0",
+  "description": "Express server with logger and authorization middleware",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
